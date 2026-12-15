@@ -1,0 +1,16 @@
+scenario,run,event
+voice,A,prompt
+voice,A,recognized
+voice,A,answer
+voice,A,spoken
+voice,B,prompt
+voice,B,recognized
+voice,B,answer
+voice,B,spoken
+voice,B,spoken
+navigation,C,goal
+navigation,C,arrived
+navigation,C,announced
+navigation,D,goal
+navigation,D,announced
+navigation,D,arrived
