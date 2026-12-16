@@ -6,9 +6,9 @@
 
 **G1 抓起水瓶，移到箱口松手，再空手收臂。** 我用 Python 协调左臂五个关节与 Revo2 灵巧手。按视觉提示人工摆位后，左臂执行固定轨迹。
 
-**[48 秒实拍](media/g1-transfer.mp4)** · [关键帧](media/sequence.jpg) · [完整时序](examples/arm_hand.md) · [示例源码](examples/arm_hand.py)
+**[48 秒实拍](media/grasp.md)** · [关键帧](media/sequence.jpg) · [完整时序](examples/arm_hand.md) · [示例源码](examples/arm_hand.py)
 
-<a href="media/g1-transfer.mp4"><picture>
+<a href="media/grasp.md"><picture>
   <source media="(max-width: 560px)" srcset="media/held.jpg">
   <img src="media/sequence.jpg" alt="G1 沿固定轨迹抓起水瓶。实拍第 23 秒可见瓶底已离开桌面。点击播放完整动作。">
 </picture></a>
