@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="425" viewBox="0 0 352 425" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<title id="t">ROS 1 巡航中的任务与速度控制</title><desc id="d">视觉线索交给任务状态机。到点和播放回执控制任务进度，TEB 速度指令经激光保护后发到底盘。</desc>
+<defs>
+<marker id="tip-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#65b4ff"/></marker>
+<marker id="tip-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#48d9c0"/></marker>
+<marker id="tip-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#bd97ff"/></marker>
+<marker id="tip-sub" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#aab9c8"/></marker>
+<marker id="tip-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#f0c35c"/></marker>
+</defs>
+<rect x="1" y="1" width="350" height="423" rx="13" fill="#161b22" fill-opacity="1" stroke="#394453"/>
+<rect x="18" y="19" width="17" height="4" rx="2" fill="#bd97ff" fill-opacity="1" stroke="none"/>
+<text x="44" y="27" fill="#e6edf3" font-size="16" font-weight="640" text-anchor="start">巡航任务与速度控制</text>
+<text x="334" y="26" fill="#aab9c8" font-size="14" font-weight="550" text-anchor="end">ROS 1</text>
+<rect x="17" y="52" width="142" height="59" rx="8" fill="#0d1117" fill-opacity="1" stroke="#394453"/>
+<rect x="18" y="62" width="3" height="39" rx="1.5" fill="#65b4ff" fill-opacity="1" stroke="none"/>
+<text x="88.0" y="77.5" fill="#65b4ff" font-size="16" font-weight="630" text-anchor="middle">视觉线索</text>
+<text x="88.0" y="99.5" fill="#aab9c8" font-size="14" font-weight="500" text-anchor="middle">无效时换位补拍</text>
+<path d="M161 82 H190" fill="none" stroke="#aab9c8" stroke-linejoin="round" stroke-width="1.7" marker-end="url(#tip-sub)"/>
+<rect x="193" y="52" width="142" height="59" rx="8" fill="#0d1117" fill-opacity="1" stroke="#394453"/>
+<rect x="194" y="62" width="3" height="39" rx="1.5" fill="#65b4ff" fill-opacity="1" stroke="none"/>
+<text x="264.0" y="77.5" fill="#65b4ff" font-size="16" font-weight="630" text-anchor="middle">任务状态机</text>
+<text x="264.0" y="99.5" fill="#aab9c8" font-size="14" font-weight="500" text-anchor="middle">选择下一站</text>
+<path d="M264 113 V129 H176 V144" fill="none" stroke="#aab9c8" stroke-linejoin="round" stroke-width="1.7" marker-end="url(#tip-sub)"/>
+<rect x="17" y="147" width="318" height="45" rx="8" fill="#0d1117" fill-opacity="1" stroke="#394453"/>
+<rect x="18" y="157" width="3" height="25" rx="1.5" fill="#bd97ff" fill-opacity="1" stroke="none"/>
+<text x="176.0" y="175.0" fill="#bd97ff" font-size="16" font-weight="630" text-anchor="middle">move_base  /  TEB</text>
+<path d="M176 194 V207 H88 V221" fill="none" stroke="#65b4ff" stroke-linejoin="round" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+<text x="88" y="246" fill="#65b4ff" font-size="15" font-weight="630" text-anchor="middle">任务进度</text>
+<rect x="17" y="261" width="142" height="59" rx="8" fill="#0d1117" fill-opacity="1" stroke="#394453"/>
+<rect x="18" y="271" width="3" height="39" rx="1.5" fill="#65b4ff" fill-opacity="1" stroke="none"/>
+<text x="88.0" y="286.5" fill="#65b4ff" font-size="16" font-weight="630" text-anchor="middle">到点判定</text>
+<text x="88.0" y="308.5" fill="#aab9c8" font-size="14" font-weight="500" text-anchor="middle">位置与朝向</text>
+<path d="M88 322 V344" fill="none" stroke="#65b4ff" stroke-linejoin="round" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+<rect x="17" y="347" width="142" height="48" rx="8" fill="#0d1117" fill-opacity="1" stroke="#394453"/>
+<rect x="18" y="357" width="3" height="28" rx="1.5" fill="#65b4ff" fill-opacity="1" stroke="none"/>
+<text x="88.0" y="376.5" fill="#65b4ff" font-size="15" font-weight="630" text-anchor="middle">播报与回执</text>
+<path d="M176 194 V207 H264 V221" fill="none" stroke="#48d9c0" stroke-linejoin="round" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+<text x="264" y="246" fill="#48d9c0" font-size="15" font-weight="630" text-anchor="middle">底盘速度</text>
+<rect x="193" y="261" width="142" height="59" rx="8" fill="#0d1117" fill-opacity="1" stroke="#394453"/>
+<rect x="194" y="271" width="3" height="39" rx="1.5" fill="#48d9c0" fill-opacity="1" stroke="none"/>
+<text x="264.0" y="286.5" fill="#48d9c0" font-size="16" font-weight="630" text-anchor="middle">激光限速</text>
+<text x="264.0" y="308.5" fill="#aab9c8" font-size="14" font-weight="500" text-anchor="middle">间隙与 TTC</text>
+<path d="M264 322 V344" fill="none" stroke="#48d9c0" stroke-linejoin="round" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+<rect x="193" y="347" width="142" height="48" rx="8" fill="#0d1117" fill-opacity="1" stroke="#394453"/>
+<rect x="194" y="357" width="3" height="28" rx="1.5" fill="#48d9c0" fill-opacity="1" stroke="none"/>
+<text x="264.0" y="376.5" fill="#48d9c0" font-size="15" font-weight="630" text-anchor="middle">底盘执行</text>
+</svg>

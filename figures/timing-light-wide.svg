@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="354" viewBox="0 0 850 354" role="img" aria-labelledby="ttl desc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<title id="ttl">臂手时序 · 合成指令</title>
+<desc id="desc">上图为肩俯仰和肘部的归一化目标，中间为离散手型，下图为接管权重。手指切换期间关节目标保持不变。所有轨迹均由离线程序生成。</desc>
+<rect width="850" height="354" rx="10" fill="#ffffff"/>
+<text x="48.00" y="29" fill="#1f2328" font-size="16" text-anchor="start" font-weight="650">关节目标 · 合成示例</text>
+<path d="M646.00 24L667.00 24" stroke="#0969da" stroke-width="3" />
+<text x="673.00" y="29" fill="#0969da" font-size="15" text-anchor="start" font-weight="500">肩俯仰</text>
+<path d="M738.00 24L758.00 24" stroke="#087a6c" stroke-width="3" stroke-dasharray="6 3"/>
+<text x="764.00" y="29" fill="#087a6c" font-size="15" text-anchor="start" font-weight="500">肘关节</text>
+<rect x="293.57" y="55" width="81.86" height="120" fill="#f0e9ff"/>
+<text x="334.50" y="49" fill="#7845ce" font-size="13" text-anchor="middle" font-weight="500">手臂保持</text>
+<path d="M48.00 55L48.00 315" stroke="#d5dde6" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="48.00" y="340" fill="#536274" font-size="14" text-anchor="middle" font-weight="500">0</text>
+<path d="M157.14 55L157.14 315" stroke="#d5dde6" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="157.14" y="340" fill="#536274" font-size="14" text-anchor="middle" font-weight="500">2</text>
+<path d="M266.29 55L266.29 315" stroke="#d5dde6" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="266.29" y="340" fill="#536274" font-size="14" text-anchor="middle" font-weight="500">4</text>
+<path d="M375.43 55L375.43 315" stroke="#d5dde6" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="375.43" y="340" fill="#536274" font-size="14" text-anchor="middle" font-weight="500">6</text>
+<path d="M484.57 55L484.57 315" stroke="#d5dde6" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="484.57" y="340" fill="#536274" font-size="14" text-anchor="middle" font-weight="500">8</text>
+<path d="M593.71 55L593.71 315" stroke="#d5dde6" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="593.71" y="340" fill="#536274" font-size="14" text-anchor="middle" font-weight="500">10</text>
+<path d="M702.86 55L702.86 315" stroke="#d5dde6" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="702.86" y="340" fill="#536274" font-size="14" text-anchor="middle" font-weight="500">12</text>
+<path d="M812.00 55L812.00 315" stroke="#d5dde6" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="812.00" y="340" fill="#536274" font-size="14" text-anchor="middle" font-weight="500">14 s</text>
+<path d="M48.00 55L812.00 55" stroke="#d5dde6" stroke-width="1" />
+<text x="38.00" y="60" fill="#536274" font-size="13" text-anchor="end" font-weight="500">1</text>
+<path d="M48.00 115L812.00 115" stroke="#d5dde6" stroke-width="1" />
+<text x="38.00" y="120" fill="#536274" font-size="13" text-anchor="end" font-weight="500">½</text>
+<path d="M48.00 175L812.00 175" stroke="#d5dde6" stroke-width="1" />
+<text x="38.00" y="180" fill="#536274" font-size="13" text-anchor="end" font-weight="500">0</text>
+<path d="M48.00 268L812.00 268" stroke="#d5dde6" stroke-width="1" />
+<text x="38.00" y="273" fill="#536274" font-size="13" text-anchor="end" font-weight="500">1</text>
+<path d="M48.00 315L812.00 315" stroke="#d5dde6" stroke-width="1" />
+<text x="38.00" y="320" fill="#536274" font-size="13" text-anchor="end" font-weight="500">0</text>
+<polyline points="48.00,160.60 113.49,160.60 157.14,145.00 211.71,91.00 293.57,74.20 375.43,74.20 440.91,62.20 506.40,79.00 539.14,106.60 577.34,106.60 631.91,91.00 675.57,133.00 757.43,160.60 812.00,160.60" stroke="#0969da" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="48.00,136.60 113.49,136.60 157.14,64.60 211.71,69.40 293.57,145.00 375.43,145.00 440.91,110.20 506.40,100.60 539.14,129.40 577.34,129.40 631.91,69.40 675.57,85.00 757.43,136.60 812.00,136.60" stroke="#087a6c" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 4"/>
+<text x="48.00" y="203" fill="#1f2328" font-size="14" text-anchor="start" font-weight="600">手型指令</text>
+<text x="48.00" y="257" fill="#1f2328" font-size="14" text-anchor="start" font-weight="600">控制权重</text>
+<polyline points="48.00,315.00 102.57,268.00 757.43,268.00 812.00,315.00" stroke="#7845ce" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="48.00" y="211" width="246.66" height="26" fill="#e4f3ff"/>
+<text x="171.33" y="229" fill="#0969da" font-size="14" text-anchor="middle" font-weight="600">张开</text>
+<rect x="294.66" y="211" width="38.20" height="26" fill="#f0e9ff"/>
+<text x="313.76" y="202" fill="#7845ce" font-size="13" text-anchor="middle" font-weight="500">拇指预备</text>
+<path d="M313.76 205L313.76 219" stroke="#7845ce" stroke-width="1.2" />
+<rect x="332.86" y="211" width="207.37" height="26" fill="#e6f7f2"/>
+<text x="436.55" y="229" fill="#087a6c" font-size="14" text-anchor="middle" font-weight="600">握紧</text>
+<rect x="540.23" y="211" width="271.77" height="26" fill="#e4f3ff"/>
+<text x="676.12" y="229" fill="#0969da" font-size="14" text-anchor="middle" font-weight="600">张开</text>
+</svg>

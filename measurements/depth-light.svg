@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="280" viewBox="0 0 412 280" role="img" aria-labelledby="t d">
+<title id="t">八组静态摆位的组内深度极差</title><desc id="d">每组 20 条读数，极差最小 2 毫米，最大 19 毫米。</desc>
+<rect x=".5" y=".5" width="411" height="279" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<g font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="18.00" y="30.00" font-size="20" font-weight="650" text-anchor="start" fill="#1f2328">组内深度极差</text>
+<text x="393.00" y="30.00" font-size="16" font-weight="500" text-anchor="end" fill="#52606c">每组 20 帧  /  mm</text>
+<line x1="35" y1="225.0" x2="394" y2="225.0" stroke="#d1d9e0" stroke-width="1" />
+<text x="29.00" y="230.00" font-size="16" font-weight="500" text-anchor="end" fill="#52606c">0</text>
+<line x1="35" y1="149.5" x2="394" y2="149.5" stroke="#d1d9e0" stroke-width="1" />
+<text x="29.00" y="154.50" font-size="16" font-weight="500" text-anchor="end" fill="#52606c">10</text>
+<line x1="35" y1="74.0" x2="394" y2="74.0" stroke="#d1d9e0" stroke-width="1" />
+<text x="29.00" y="79.00" font-size="16" font-weight="500" text-anchor="end" fill="#52606c">20</text>
+<rect x="45" y="141.95" width="20" height="83.05" rx="3" fill="#0969da"/>
+<text x="55.00" y="133.95" font-size="17" font-weight="650" text-anchor="middle" fill="#0969da">11</text>
+<text x="55.00" y="252.00" font-size="16" font-weight="500" text-anchor="middle" fill="#1f2328">F1</text>
+<rect x="90" y="141.95" width="20" height="83.05" rx="3" fill="#0969da"/>
+<text x="100.00" y="133.95" font-size="17" font-weight="650" text-anchor="middle" fill="#0969da">11</text>
+<text x="100.00" y="252.00" font-size="16" font-weight="500" text-anchor="middle" fill="#1f2328">F2</text>
+<rect x="135" y="81.55" width="20" height="143.45" rx="3" fill="#7841c2"/>
+<text x="145.00" y="73.55" font-size="17" font-weight="650" text-anchor="middle" fill="#7841c2">19</text>
+<text x="145.00" y="252.00" font-size="16" font-weight="500" text-anchor="middle" fill="#1f2328">F3</text>
+<rect x="180" y="209.90" width="20" height="15.10" rx="3" fill="#007267"/>
+<text x="190.00" y="201.90" font-size="17" font-weight="650" text-anchor="middle" fill="#007267">2</text>
+<text x="190.00" y="252.00" font-size="16" font-weight="500" text-anchor="middle" fill="#1f2328">F4</text>
+<rect x="225" y="202.35" width="20" height="22.65" rx="3" fill="#0969da"/>
+<text x="235.00" y="194.35" font-size="17" font-weight="650" text-anchor="middle" fill="#0969da">3</text>
+<text x="235.00" y="252.00" font-size="16" font-weight="500" text-anchor="middle" fill="#1f2328">REF</text>
+<rect x="270" y="111.75" width="20" height="113.25" rx="3" fill="#0969da"/>
+<text x="280.00" y="103.75" font-size="17" font-weight="650" text-anchor="middle" fill="#0969da">15</text>
+<text x="280.00" y="252.00" font-size="16" font-weight="500" text-anchor="middle" fill="#1f2328">R1</text>
+<rect x="315" y="194.80" width="20" height="30.20" rx="3" fill="#0969da"/>
+<text x="325.00" y="186.80" font-size="17" font-weight="650" text-anchor="middle" fill="#0969da">4</text>
+<text x="325.00" y="252.00" font-size="16" font-weight="500" text-anchor="middle" fill="#1f2328">R2</text>
+<rect x="360" y="168.38" width="20" height="56.62" rx="3" fill="#0969da"/>
+<text x="370.00" y="160.38" font-size="17" font-weight="650" text-anchor="middle" fill="#0969da">7.5</text>
+<text x="370.00" y="252.00" font-size="16" font-weight="500" text-anchor="middle" fill="#1f2328">R3</text>
+</g></svg>

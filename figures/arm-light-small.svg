@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="468" viewBox="0 0 352 468" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<title id="t">G1 左臂与灵巧手的分段协同</title><desc id="d">视觉提示人工摆位。接管后检查起姿。手臂保持预抓目标时先调拇指、再闭合五指，松手后收臂并交还控制。</desc>
+<defs>
+<marker id="tip-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#0969da"/></marker>
+<marker id="tip-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#08796b"/></marker>
+<marker id="tip-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#7444c8"/></marker>
+<marker id="tip-sub" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#536274"/></marker>
+<marker id="tip-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#905e04"/></marker>
+</defs>
+<rect x="1" y="1" width="350" height="466" rx="13" fill="#f6f8fa" fill-opacity="1" stroke="#d2dae3"/>
+<rect x="18" y="19" width="17" height="4" rx="2" fill="#0969da" fill-opacity="1" stroke="none"/>
+<text x="44" y="27" fill="#1f2328" font-size="16" font-weight="640" text-anchor="start">臂手协同</text>
+<text x="334" y="26" fill="#536274" font-size="14" font-weight="550" text-anchor="end">G1  /  Revo2</text>
+<text x="176" y="56" fill="#536274" font-size="15" font-weight="500" text-anchor="middle">人工对位后，沿固定轨迹执行</text>
+<rect x="19" y="76" width="140" height="57" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d2dae3"/>
+<rect x="20" y="86" width="3" height="37" rx="1.5" fill="#7444c8" fill-opacity="1" stroke="none"/>
+<text x="89.0" y="100.5" fill="#7444c8" font-size="16" font-weight="630" text-anchor="middle">1 s 接管</text>
+<text x="89.0" y="122.5" fill="#536274" font-size="14" font-weight="500" text-anchor="middle">权重 0 → 1</text>
+<path d="M162 104 H190" fill="none" stroke="#536274" stroke-linejoin="round" stroke-width="1.7" marker-end="url(#tip-sub)"/>
+<rect x="193" y="76" width="140" height="57" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d2dae3"/>
+<rect x="194" y="86" width="3" height="37" rx="1.5" fill="#7444c8" fill-opacity="1" stroke="none"/>
+<text x="263.0" y="100.5" fill="#7444c8" font-size="16" font-weight="630" text-anchor="middle">起姿检查</text>
+<text x="263.0" y="122.5" fill="#536274" font-size="14" font-weight="500" text-anchor="middle">必要时缓慢回位</text>
+<text x="89" y="165" fill="#0969da" font-size="15" font-weight="640" text-anchor="middle">左臂 · 50 Hz</text>
+<text x="263" y="165" fill="#08796b" font-size="15" font-weight="640" text-anchor="middle">手指 · Modbus</text>
+<rect x="19" y="179" width="140" height="40" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d2dae3"/>
+<rect x="20" y="189" width="3" height="20" rx="1.5" fill="#0969da" fill-opacity="1" stroke="none"/>
+<text x="89.0" y="204.5" fill="#0969da" font-size="15" font-weight="630" text-anchor="middle">伸向瓶侧</text>
+<path d="M161 199 H191" fill="none" stroke="#536274" stroke-linejoin="round" stroke-width="1.7" stroke-dasharray="4 4"/>
+<rect x="193" y="179" width="140" height="40" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d2dae3"/>
+<rect x="194" y="189" width="3" height="20" rx="1.5" fill="#08796b" fill-opacity="1" stroke="none"/>
+<text x="263.0" y="204.5" fill="#08796b" font-size="15" font-weight="630" text-anchor="middle">手指张开</text>
+<path d="M89 221 v13" fill="none" stroke="#0969da" stroke-linejoin="round" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+<path d="M263 221 v13" fill="none" stroke="#08796b" stroke-linejoin="round" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+<rect x="19" y="236" width="140" height="40" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d2dae3"/>
+<rect x="20" y="246" width="3" height="20" rx="1.5" fill="#0969da" fill-opacity="1" stroke="none"/>
+<text x="89.0" y="261.5" fill="#0969da" font-size="15" font-weight="630" text-anchor="middle">保持预抓位</text>
+<path d="M161 256 H191" fill="none" stroke="#536274" stroke-linejoin="round" stroke-width="1.7" stroke-dasharray="4 4"/>
+<rect x="193" y="236" width="140" height="40" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d2dae3"/>
+<rect x="194" y="246" width="3" height="20" rx="1.5" fill="#08796b" fill-opacity="1" stroke="none"/>
+<text x="263.0" y="261.5" fill="#08796b" font-size="15" font-weight="630" text-anchor="middle">拇指预备再握紧</text>
+<path d="M89 278 v13" fill="none" stroke="#0969da" stroke-linejoin="round" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+<path d="M263 278 v13" fill="none" stroke="#08796b" stroke-linejoin="round" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+<rect x="19" y="293" width="140" height="40" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d2dae3"/>
+<rect x="20" y="303" width="3" height="20" rx="1.5" fill="#0969da" fill-opacity="1" stroke="none"/>
+<text x="89.0" y="318.5" fill="#0969da" font-size="15" font-weight="630" text-anchor="middle">抬起并转移</text>
+<path d="M161 313 H191" fill="none" stroke="#536274" stroke-linejoin="round" stroke-width="1.7" stroke-dasharray="4 4"/>
+<rect x="193" y="293" width="140" height="40" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d2dae3"/>
+<rect x="194" y="303" width="3" height="20" rx="1.5" fill="#08796b" fill-opacity="1" stroke="none"/>
+<text x="263.0" y="318.5" fill="#08796b" font-size="15" font-weight="630" text-anchor="middle">维持握姿</text>
+<path d="M89 335 v13" fill="none" stroke="#0969da" stroke-linejoin="round" stroke-width="1.7" marker-end="url(#tip-blue)"/>
+<path d="M263 335 v13" fill="none" stroke="#08796b" stroke-linejoin="round" stroke-width="1.7" marker-end="url(#tip-teal)"/>
+<rect x="19" y="350" width="140" height="40" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d2dae3"/>
+<rect x="20" y="360" width="3" height="20" rx="1.5" fill="#0969da" fill-opacity="1" stroke="none"/>
+<text x="89.0" y="375.5" fill="#0969da" font-size="15" font-weight="630" text-anchor="middle">保持松手位</text>
+<path d="M161 370 H191" fill="none" stroke="#536274" stroke-linejoin="round" stroke-width="1.7" stroke-dasharray="4 4"/>
+<rect x="193" y="350" width="140" height="40" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d2dae3"/>
+<rect x="194" y="360" width="3" height="20" rx="1.5" fill="#08796b" fill-opacity="1" stroke="none"/>
+<text x="263.0" y="375.5" fill="#08796b" font-size="15" font-weight="630" text-anchor="middle">张开手指</text>
+<text x="176" y="414" fill="#536274" font-size="14" font-weight="500" text-anchor="middle">同一行表示同一阶段</text>
+<text x="176" y="444" fill="#7444c8" font-size="15" font-weight="620" text-anchor="middle">空手收臂后交还控制权　1 → 0</text>
+</svg>

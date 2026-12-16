@@ -1,0 +1,4 @@
+pose,frames,min_depth_mm,max_depth_mm,dx_mm,dy_mm,dz_mm,du_px,dv_px
+center,5,498,502,0,0,0,0,0
+pixel,5,498,502,0,0,0,10,0
+far,5,588,592,2,1,90,0,2

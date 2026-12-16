@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="286" viewBox="0 0 864 286" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<title id="t">从机载降噪到语音问答</title><desc id="d">机载降噪后流式识别，最终文本去重后进入有界队列。后台检索决定回答、追问或不播报。</desc>
+<defs>
+<marker id="tip-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#0969da"/></marker>
+<marker id="tip-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#08796b"/></marker>
+<marker id="tip-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#7444c8"/></marker>
+<marker id="tip-sub" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#536274"/></marker>
+<marker id="tip-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#905e04"/></marker>
+</defs>
+<rect x="1" y="1" width="862" height="284" rx="13" fill="#f6f8fa" fill-opacity="1" stroke="#d2dae3"/>
+<rect x="24" y="19" width="17" height="4" rx="2" fill="#08796b" fill-opacity="1" stroke="none"/>
+<text x="50" y="27" fill="#1f2328" font-size="18" font-weight="640" text-anchor="start">实时语音问答</text>
+<text x="840" y="26" fill="#536274" font-size="15" font-weight="550" text-anchor="end">G1  /  Audio</text>
+<rect x="22" y="48" width="181" height="65" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d2dae3"/>
+<rect x="23" y="58" width="3" height="45" rx="1.5" fill="#08796b" fill-opacity="1" stroke="none"/>
+<text x="112.5" y="76.5" fill="#08796b" font-size="17" font-weight="630" text-anchor="middle">机载降噪</text>
+<text x="112.5" y="98.5" fill="#536274" font-size="15" font-weight="500" text-anchor="middle">VAD 调节 · Wiener</text>
+<path d="M206 80.5 h25" fill="none" stroke="#536274" stroke-linejoin="round" stroke-width="1.7" marker-end="url(#tip-sub)"/>
+<rect x="235" y="48" width="181" height="65" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d2dae3"/>
+<rect x="236" y="58" width="3" height="45" rx="1.5" fill="#0969da" fill-opacity="1" stroke="none"/>
+<text x="325.5" y="76.5" fill="#0969da" font-size="17" font-weight="630" text-anchor="middle">云端流式识别</text>
+<text x="325.5" y="98.5" fill="#536274" font-size="15" font-weight="500" text-anchor="middle">最终文本去重</text>
+<path d="M419 80.5 h25" fill="none" stroke="#536274" stroke-linejoin="round" stroke-width="1.7" marker-end="url(#tip-sub)"/>
+<rect x="448" y="48" width="181" height="65" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d2dae3"/>
+<rect x="449" y="58" width="3" height="45" rx="1.5" fill="#7444c8" fill-opacity="1" stroke="none"/>
+<text x="538.5" y="76.5" fill="#7444c8" font-size="17" font-weight="630" text-anchor="middle">有界队列</text>
+<text x="538.5" y="98.5" fill="#536274" font-size="15" font-weight="500" text-anchor="middle">满时丢弃新结果</text>
+<path d="M632 80.5 h25" fill="none" stroke="#536274" stroke-linejoin="round" stroke-width="1.7" marker-end="url(#tip-sub)"/>
+<rect x="661" y="48" width="181" height="65" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d2dae3"/>
+<rect x="662" y="58" width="3" height="45" rx="1.5" fill="#0969da" fill-opacity="1" stroke="none"/>
+<text x="751.5" y="76.5" fill="#0969da" font-size="17" font-weight="630" text-anchor="middle">后台检索</text>
+<text x="751.5" y="98.5" fill="#536274" font-size="15" font-weight="500" text-anchor="middle">得分、分差与机型</text>
+<path d="M751 115 V135 H148 V157" fill="none" stroke="#536274" stroke-linejoin="round" stroke-width="1.7" marker-end="url(#tip-sub)"/>
+<path d="M432 135 V157" fill="none" stroke="#536274" stroke-linejoin="round" stroke-width="1.7" marker-end="url(#tip-sub)"/>
+<path d="M718 135 V157" fill="none" stroke="#536274" stroke-linejoin="round" stroke-width="1.7" marker-end="url(#tip-sub)"/>
+<rect x="22" y="161" width="251" height="60" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d2dae3"/>
+<rect x="23" y="171" width="3" height="40" rx="1.5" fill="#08796b" fill-opacity="1" stroke="none"/>
+<text x="147.5" y="187.0" fill="#08796b" font-size="17" font-weight="630" text-anchor="middle">播报答案</text>
+<text x="147.5" y="209.0" fill="#536274" font-size="15" font-weight="500" text-anchor="middle">可靠命中</text>
+<rect x="307" y="161" width="251" height="60" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d2dae3"/>
+<rect x="308" y="171" width="3" height="40" rx="1.5" fill="#7444c8" fill-opacity="1" stroke="none"/>
+<text x="432.5" y="187.0" fill="#7444c8" font-size="17" font-weight="630" text-anchor="middle">追问机型</text>
+<text x="432.5" y="209.0" fill="#536274" font-size="15" font-weight="500" text-anchor="middle">同一故障存在机型歧义</text>
+<rect x="592" y="161" width="251" height="60" rx="8" fill="#ffffff" fill-opacity="1" stroke="#d2dae3"/>
+<rect x="593" y="171" width="3" height="40" rx="1.5" fill="#536274" fill-opacity="1" stroke="none"/>
+<text x="717.5" y="187.0" fill="#536274" font-size="17" font-weight="630" text-anchor="middle">跳过播报</text>
+<text x="717.5" y="209.0" fill="#536274" font-size="15" font-weight="500" text-anchor="middle">信息不足或匹配过弱</text>
+<text x="432" y="259" fill="#536274" font-size="16" font-weight="500" text-anchor="middle">播报期间只接受停止口令　·　结束后短暂等待，再恢复问答</text>
+</svg>

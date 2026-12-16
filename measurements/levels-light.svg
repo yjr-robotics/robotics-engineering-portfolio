@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="282" viewBox="0 0 412 282" role="img" aria-labelledby="t d">
+<title id="t">10 秒纯风噪回放 · 分秒 RMS 电平</title><desc id="d">输入和输出均按一秒分段。整段输入 −44.21 dBFS，输出 −57.34 dBFS。</desc>
+<rect x=".5" y=".5" width="411" height="281" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<g font-family="system-ui, -apple-system, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="18.00" y="30.00" font-size="20" font-weight="650" text-anchor="start" fill="#1f2328">纯风噪回放</text>
+<line x1="178" y1="24" x2="206" y2="24" stroke="#0969da" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="214.00" y="30.00" font-size="17" font-weight="650" text-anchor="start" fill="#0969da">输入</text>
+<line x1="292" y1="24" x2="320" y2="24" stroke="#007267" stroke-width="3" />
+<text x="328.00" y="30.00" font-size="17" font-weight="650" text-anchor="start" fill="#007267">输出</text>
+<line x1="54" y1="64.0" x2="390" y2="64.0" stroke="#d1d9e0" stroke-width="1" />
+<text x="43.00" y="70.00" font-size="17" font-weight="500" text-anchor="end" fill="#52606c">−40</text>
+<line x1="54" y1="115.5" x2="390" y2="115.5" stroke="#d1d9e0" stroke-width="1" />
+<text x="43.00" y="121.50" font-size="17" font-weight="500" text-anchor="end" fill="#52606c">−50</text>
+<line x1="54" y1="167.0" x2="390" y2="167.0" stroke="#d1d9e0" stroke-width="1" />
+<text x="43.00" y="173.00" font-size="17" font-weight="500" text-anchor="end" fill="#52606c">−60</text>
+<line x1="54" y1="218.5" x2="390" y2="218.5" stroke="#d1d9e0" stroke-width="1" />
+<text x="43.00" y="224.50" font-size="17" font-weight="500" text-anchor="end" fill="#52606c">−70</text>
+<polyline fill="none" stroke="#0969da" stroke-width="3" stroke-linejoin="round" stroke-dasharray="7 4" points="54.0,92.39 87.6,92.39 87.6,88.41 121.2,88.41 121.2,84.70 154.8,84.70 154.8,85.29 188.4,85.29 188.4,86.52 222.0,86.52 222.0,77.44 255.6,77.44 255.6,83.48 289.2,83.48 289.2,86.75 322.8,86.75 322.8,89.08 356.4,89.08 356.4,85.93 390.0,85.93"/>
+<polyline fill="none" stroke="#007267" stroke-width="3" stroke-linejoin="round"  points="54.0,161.29 87.6,161.29 87.6,136.89 121.2,136.89 121.2,114.78 154.8,114.78 154.8,182.84 188.4,182.84 188.4,189.50 222.0,189.50 222.0,173.08 255.6,173.08 255.6,187.45 289.2,187.45 289.2,190.32 322.8,190.32 322.8,194.05 356.4,194.05 356.4,191.47 390.0,191.47"/>
+<text x="54.00" y="245.00" font-size="17" font-weight="500" text-anchor="middle" fill="#52606c">0</text>
+<text x="121.20" y="245.00" font-size="17" font-weight="500" text-anchor="middle" fill="#52606c">2</text>
+<text x="188.40" y="245.00" font-size="17" font-weight="500" text-anchor="middle" fill="#52606c">4</text>
+<text x="255.60" y="245.00" font-size="17" font-weight="500" text-anchor="middle" fill="#52606c">6</text>
+<text x="322.80" y="245.00" font-size="17" font-weight="500" text-anchor="middle" fill="#52606c">8</text>
+<text x="390.00" y="245.00" font-size="17" font-weight="500" text-anchor="middle" fill="#52606c">10</text>
+<text x="18.00" y="270.00" font-size="16" font-weight="500" text-anchor="start" fill="#52606c">RMS · dBFS</text>
+<text x="392.00" y="270.00" font-size="16" font-weight="500" text-anchor="end" fill="#52606c">每段 1 秒</text>
+</g></svg>
