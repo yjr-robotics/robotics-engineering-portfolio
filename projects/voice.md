@@ -2,6 +2,12 @@
 
 # G1 实时语音问答与播报打断
 
+https://github.com/user-attachments/assets/b3bf6fe7-954d-4c2f-a7c5-ac01a0fb1e82
+
+**模拟座舱实拍 · 40 秒**　[下载 4K 原版（153 MB，含可选中文字幕）](https://github.com/yjr-robotics/robotics-engineering-portfolio/releases/download/g1-voice-demo/G1-voice-demo-4K60-HDR.mp4)
+
+两轮问答都保留了从提问到播报的实际等待时间。视频收音经轻度降噪和响度调整。
+
 **口述问题后，G1 从本地知识库找到对应条目并播报。** 在另一次真机交互中，用户说出停止口令，机器人中断播报并恢复监听。
 
 我负责人机协同交互模块，开发实时降噪前端和异步问答流程，接入本地检索与 G1 播报，后续迁移了云端流式语音识别接口。
